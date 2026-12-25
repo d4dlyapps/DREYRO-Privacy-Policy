@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — DREYRO by D4Dly</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --text: #141824;
+      --muted: #4b5563;
+      --border: #dde3ec;
+      --accent: #0e7490;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f1c;
+        --surface: #13192c;
+        --text: #eef2f7;
+        --muted: #9aa7bc;
+        --border: #25304d;
+        --accent: #38bdf8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 3.5rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    .eyebrow {
+      margin: 0 0 0.35rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.9rem;
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin-top: 2rem;
+      margin-bottom: 0.6rem;
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+    p {
+      margin: 0 0 0.9rem;
+    }
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+    }
+    li {
+      margin-bottom: 0.4rem;
+    }
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">D4Dly · DREYRO</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Application: <strong>DREYRO</strong> (<code>com.d4dly.dreyro</code>)<br>
+        Developer: <strong>D4Dly</strong><br>
+        Effective Date: December 25, 2026<br>
+        Contact: <a href="mailto:d4dlyapps@gmail.com">d4dlyapps@gmail.com</a>
+      </p>
+    </header>
+
+    <section class="summary-box">
+      <p style="margin: 0;">
+        <strong>Overview:</strong> DREYRO is an offline Android arcade game developed by D4Dly.
+        D4Dly does not require accounts, does not include advertising, analytics, or third-party
+        tracking SDKs, and does not initiate network transmissions from the app. Game scores and
+        preferences are stored locally on your device. Separate Android and Google Play platform
+        services (including optional Android Auto Backup to Google Drive) are governed by Google's
+        policies and your device settings.
+      </p>
+    </section>
+
+    <section>
+      <h2>1. Information We Collect</h2>
+      <p>
+        D4Dly does not collect personal information, device identifiers, location data, contacts,
+        photos, audio recordings, or usage telemetry through DREYRO. The app does not declare the
+        Android <code>INTERNET</code> permission or any other Android runtime permissions, and
+        DREYRO's own code does not transmit data to D4Dly or any external server.
+      </p>
+      <p>
+        DREYRO does not offer user accounts, logins, cloud leaderboards, or in-app purchases.
+        Platform-level services provided independently by Android and Google Play are described in
+        Sections 3 and 5.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Locally Stored Game Data</h2>
+      <p>
+        To save your progress and settings on your device, DREYRO stores the following six
+        non-personal gameplay values in Android's private app storage
+        (<code>SharedPreferences</code>, file <code>d4dly_dreyro_prefs</code>):
+      </p>
+      <ul>
+        <li>Personal best score</li>
+        <li>Personal best distance</li>
+        <li>Total number of completed runs</li>
+        <li>Sound effects preference (on/off)</li>
+        <li>Ambient audio preference (on/off)</li>
+        <li>Control hints preference (on/off)</li>
+      </ul>
+      <p>
+        Temporary gameplay state during an active run (such as current score, combo, and
+        in-session obstacle adaptation) exists only in device memory while the game is running and
+        is not written to storage.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Android Auto Backup and Device Transfer</h2>
+      <p>
+        DREYRO enables Android's standard Auto Backup and device-to-device transfer features
+        specifically for your local preferences file (<code>d4dly_dreyro_prefs.xml</code>). When
+        Android Backup is enabled in your device settings, Android may back up those local scores
+        and audio/hint preferences to your Google Drive account and may restore them automatically
+        if you reinstall DREYRO or transfer data to a new Android device.
+      </p>
+      <p>
+        D4Dly does not directly access, control, or operate this Android backup storage. Backup
+        and restoration are managed solely by the Android operating system and your Google account
+        settings under Google's Privacy Policy.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Third-Party SDKs, Advertising, and Analytics</h2>
+      <p>
+        DREYRO's release build does not include third-party advertising networks, analytics
+        libraries, crash-reporting SDKs, social SDKs, or user-tracking tools.
+      </p>
+      <p>
+        D4Dly does not sell user data or share locally stored gameplay data with third parties.
+        Voluntary support correspondence is handled by D4Dly's email service provider as described
+        in Section 6.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Android and Google Play Platform Services</h2>
+      <p>
+        Independent of D4Dly and DREYRO's own code (which initiates no network transmissions),
+        downloading, installing, updating, or running the app through Google Play and Android may
+        involve platform-level services operated by Google. Depending on your device and Google
+        account settings, this may include Google Play Store distribution, Android Auto Backup to
+        Google Drive, and system-level crash or performance diagnostics. Any information processed
+        through these platform services is handled by Google under Google's Privacy Policy and your
+        device settings, not by D4Dly.
+      </p>
+      <p>
+        If you choose to tap an external link inside the game (such as opening this Privacy Policy
+        in your web browser or opening your email app to contact support), your device will launch
+        that external application directly.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Support Communications</h2>
+      <p>
+        If you voluntarily send an email to
+        <a href="mailto:d4dlyapps@gmail.com">d4dlyapps@gmail.com</a> for support or privacy
+        inquiries, D4Dly receives your email address and the contents of your message. D4Dly uses
+        that information only to review and respond to your message and does not use it for
+        marketing or share it with third parties.
+      </p>
+      <p>
+        Email transmission, delivery, and storage are also subject to the policies and technical
+        practices of your own email provider and D4Dly's email service provider (Gmail / Google),
+        which operate independently of D4Dly.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Data Retention and Deletion</h2>
+      <ul>
+        <li>
+          <strong>Local device data:</strong> You can delete all locally stored scores and settings
+          at any time by clearing DREYRO's storage in your Android device settings
+          (<em>Settings → Apps → DREYRO → Storage → Clear storage</em>) or by
+          uninstalling the game.
+        </li>
+        <li>
+          <strong>Android Auto Backup (Google Drive):</strong> The backed-up copy may remain in
+          your Google account after uninstalling the app, subject to Google's backup retention and
+          deletion policies. It may also be restored when you reinstall DREYRO or transfer data to
+          a new Android device.
+        </li>
+        <li>
+          <strong>Support emails:</strong> D4Dly retains support correspondence only as long as
+          needed to respond to and follow up on your inquiry. You may email
+          <a href="mailto:d4dlyapps@gmail.com">d4dlyapps@gmail.com</a> to request that D4Dly
+          remove prior messages from its mailbox. D4Dly does not control independent copies,
+          backups, or retention practices maintained by email service providers.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Children's Privacy</h2>
+      <p>
+        DREYRO does not collect personal information from users of any age, does not require user
+        accounts, and does not include chat, social features, or user-generated content.
+      </p>
+      <p>
+        If a parent or guardian believes a child has voluntarily sent personal information to
+        D4Dly by email, they may contact
+        <a href="mailto:d4dlyapps@gmail.com">d4dlyapps@gmail.com</a> to request removal of that
+        correspondence from D4Dly's mailbox, subject to standard email-provider handling as noted
+        in Sections 6 and 7.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Changes to This Privacy Policy</h2>
+      <p>
+        If DREYRO's data practices change in a future release, D4Dly will update this Privacy
+        Policy and revise the Effective Date at the top of this page before releasing the updated
+        version.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Contact Us</h2>
+      <p>
+        If you have questions or requests regarding this Privacy Policy or DREYRO, please contact:<br>
+        <strong>D4Dly</strong><br>
+        Email: <a href="mailto:d4dlyapps@gmail.com">d4dlyapps@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      © 2026 D4Dly. All rights reserved. DREYRO — The art of staying one step ahead.
+    </footer>
+  </main>
+</body>
+</html>
